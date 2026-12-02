@@ -90,6 +90,8 @@ return [
     'files' => [
         // base_path('config/quick-links.php') => 'quick config',
     ],
+
+    'permissions' => env('QUICK_LINKS_SHOW_PERMISSIONS', true),
 ];
 ```
 
